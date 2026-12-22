@@ -41,7 +41,7 @@ int main() {
 
     int result = sol.search(arr, target);
 
-    cout << "Target index: " << result << endl; // Expected output: 4
+    cout << "Target index: " << result << endl; // expected output: 4
 
     return 0;
 }
