@@ -20,4 +20,20 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0319-bulb-switcher) |
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shubhammundkar/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shubhammundkar/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shubhammundkar/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shubhammundkar/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
