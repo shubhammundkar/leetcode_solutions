@@ -15,6 +15,7 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 ## Math
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
 | [0319-bulb-switcher](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0319-bulb-switcher) |
 ## Brainteaser
 |  |
@@ -36,4 +37,12 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/shubhammundkar/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
