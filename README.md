@@ -24,6 +24,7 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 ## Array
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0137-single-number-ii) |
 | [3842-toggle-light-bulbs](https://github.com/shubhammundkar/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -45,4 +46,5 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
+| [0137-single-number-ii](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0137-single-number-ii) |
 <!---LeetCode Topics End-->
