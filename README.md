@@ -17,6 +17,7 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 | ------- |
 | [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
 | [0319-bulb-switcher](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0319-bulb-switcher) |
+| [0371-sum-of-two-integers](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0371-sum-of-two-integers) |
 | [3894-traffic-signal-color](https://github.com/shubhammundkar/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
@@ -49,6 +50,7 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 | ------- |
 | [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
 | [0137-single-number-ii](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0137-single-number-ii) |
+| [0371-sum-of-two-integers](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0371-sum-of-two-integers) |
 ## String
 |  |
 | ------- |
