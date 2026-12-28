@@ -51,6 +51,7 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 | [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
 | [0137-single-number-ii](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0137-single-number-ii) |
 | [0371-sum-of-two-integers](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0371-sum-of-two-integers) |
+| [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/shubhammundkar/leetcode_solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 ## String
 |  |
 | ------- |
