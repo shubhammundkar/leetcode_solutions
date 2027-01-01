@@ -26,6 +26,7 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0039-combination-sum) |
 | [0137-single-number-ii](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0137-single-number-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/shubhammundkar/leetcode_solutions/tree/master/1310-xor-queries-of-a-subarray) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shubhammundkar/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -47,6 +48,7 @@ this repo contains solutions of my leetcode from date 12th sepetember 2026 .
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0039-combination-sum) |
 | [0089-gray-code](https://github.com/shubhammundkar/leetcode_solutions/tree/master/0089-gray-code) |
 ## Bit Manipulation
 |  |
